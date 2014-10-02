@@ -4,3 +4,7 @@ Welcome to the dark-tech wiki!
 * **Update 2014-08-30**: Refresh the Header Style, Archives Setting and Styles
 * **Update 2014-09-01**：Update README.md (According to the [Update README.md #1](https://github.com/hijiangtao/dark-tech/pull/1))
 * **Update 2014-09-08**：Update the Weibo Show Effects, refresh the photo.md, simply the pagination style and solve the Archives' Article-link Bug
+
+Are you using Dark-Tech Theme now? Write down your site url and info below!
+
+* [Data.Blog](http://hijiangtao.github.io/)
